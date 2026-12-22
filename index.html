@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Practica_10</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 8px;
+            background: #0b1030;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        .parent {
+            display: grid;
+            grid-template-columns: repeat(7, minmax(0, 1fr));
+            grid-template-rows: repeat(9, 130px);
+            gap: 8px;
+        }
+        .parent > div {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            min-height: 0;
+        }
+        .parent img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .div1 { grid-area: 1 / 4 / 2 / 5; }
+        .div2 { grid-area: 2 / 1 / 4 / 3; }
+        .div3 { grid-area: 2 / 3 / 4 / 6; }
+        .div4 { grid-area: 2 / 6 / 4 / 8; }
+        .div5 { grid-area: 4 / 1 / 5 / 8; }
+        .div6 { grid-area: 5 / 1 / 6 / 3; }
+        .div7 { grid-area: 6 / 1 / 7 / 3; }
+        .div8 { grid-area: 7 / 1 / 8 / 3; }
+        .div9 { grid-area: 5 / 3 / 6 / 4; }
+        .div10 { grid-area: 6 / 3 / 7 / 4; }
+        .div11 { grid-area: 7 / 3 / 8 / 4; }
+        .div12 { grid-area: 5 / 4 / 6 / 6; }
+        .div13 { grid-area: 6 / 4 / 7 / 6; }
+        .div14 { grid-area: 7 / 4 / 8 / 6; }
+        .div15 { grid-area: 5 / 6 / 6 / 7; }
+        .div16 { grid-area: 6 / 6 / 7 / 7; }
+        .div17 { grid-area: 7 / 6 / 8 / 7; }
+        .div18 { grid-area: 5 / 7 / 10 / 8; }
+        .div19 { grid-area: 9 / 1 / 10 / 7; }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="div1"><h1>Lorem ipsum dolor sit amet.</h1></div>
+        <div class="div2"><img src="./imagenes/akbarnemati-astrophotography-10412513.png" alt="Cielo estrellado"></div>
+        <div class="div3"><img src="./imagenes/pexels-milky-way-1866822.png" alt="Cielo estrellado"></div>
+        <div class="div4"><img src="./imagenes/akbarnemati-astrophotography-10412513.png" alt="Cielo estrellado"></div>
+        <div class="div5"><img src="./imagenes/felix-mittermeier-milky-way-2695569.png" alt="Cielo estrellado"></div>
+        <div class="div6"><img src="./imagenes/compose_the_seen-starry-sky-10222199.png" alt="Cielo estrellado"></div>
+        <div class="div7"><img src="./imagenes/akbarnemati-astrophotography-10412513.png" alt="Cielo estrellado"></div>
+        <div class="div8"><img src="./imagenes/akbarnemati-astrophotography-10412513.png" alt="Cielo estrellado"></div>
+        <div class="div9"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur recusandae, a iste vero error fugit sit illo mollitia voluptas. Maiores, id fugit porro ex tenetur veritatis harum quam sed facere!</p></div>
+        <div class="div10"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus cumque, fuga voluptates quam laudantium perspiciatis molestiae magni impedit. Accusamus cupiditate non tempore </p></div>
+        <div class="div11"><p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sapiente deleniti repellendus modi ex ut? Voluptas eos molestias nostrum sint iste fuga, facere libero natus ex earum, inventore ut quidem enim?</p></div>
+        <div class="div12"><img src="./imagenes/hans-star-1654074.png" alt="Cielo estrellado"></div>
+        <div class="div13"><img src="./imagenes/akbarnemati-astrophotography-10412513.png" alt="Cielo estrellado"></div>
+        <div class="div14"><img src="./imagenes/akbarnemati-astrophotography-10412513.png". alt="Cielo estrellado"></div>
+        <div class="div15"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet unde ratione sunt adipisci, nam quasi blanditiis nisi hic iusto reprehenderit eos accusamus vero voluptatum enim ad debitis facilis. Aperiam, ipsam?</p></div>
+        <div class="div16"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio quis excepturi maxime vel atque sed illum soluta praesentium! Quae consectetur alias optio quaerat itaque. Laborum ratione ad laboriosam consectetur a!</p></div>
+        <div class="div17"><p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolores vitae rerum tenetur molestias nulla exercitationem doloribus officiis enim commodi ullam minus provident minima inventore corporis, libero consectetur itaque nisi harum.</p></div>
+        <div class="div18"><img  src="./imagenes/pexels-milky-way-1866822.png" alt="Cielo estrellado"></div>
+        <div class="div19"><footer>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem distinctio tenetur voluptates esse? Aliquid adipisci ipsam hic reprehenderit deleniti explicabo mollitia aut minima, distinctio commodi sunt ipsa facilis. Facere, similique.</footer></div>
+    </div>
+</body>
+</html>
